@@ -1,6 +1,6 @@
 # PVStruct-Mamba for Rooftop Photovoltaic Panel Segmentation
 
-[Paper DOI](https://doi.org/10.1016/j.apenergy.2026.129641) · [How the code maps to the paper](docs/implementation.md)
+[Paper DOI](https://doi.org/10.1016/j.apenergy.2026.129641)
 
 This repository contains the complete PVStruct-Mamba network from the paper's experimental codebase. You can build the model directly in PyTorch or use the MMSegmentation plugin for training and testing. Both interfaces share the same layers and preserve the original parameter names.
 
