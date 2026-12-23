@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the Applied Energy paper when using this implementation."
+title: "PVStruct-Mamba"
+type: software
+authors:
+  - name: "PVStruct-Mamba contributors"
+preferred-citation:
+  type: article
+  title: "PVStruct-mamba: A structure-aware mamba network for fine-grained rooftop photovoltaic panel segmentation from high-resolution remote sensing images"
+  authors:
+    - family-names: Liu
+      given-names: Jiabin
+    - family-names: Yang
+      given-names: Xiankun
+    - family-names: Li
+      given-names: Zhen
+    - family-names: Wang
+      given-names: Yibo
+    - family-names: Luo
+      given-names: Yiyun
+    - family-names: Wang
+      given-names: Jinnian
+    - family-names: Du
+      given-names: Peijun
+  journal: "Applied Energy"
+  volume: 431
+  year: 2027
+  doi: "10.1016/j.apenergy.2026.129641"
+  start: 129641

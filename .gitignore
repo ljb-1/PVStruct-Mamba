@@ -1,0 +1,35 @@
+# Local data, runs and model artifacts
+/data/
+/work_dirs/
+/checkpoints/
+/predictions/
+/runs/
+/wandb/
+/outputs/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.log
+*.tif
+*.tiff
+
+# Environments, builds, notebooks and editor metadata
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
